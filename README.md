@@ -20,7 +20,7 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Pragma**](https://github.com/Avinash-Baraiya/Pragma) | Turns plain English like "active customers in India, newest first" into a validated search, filter, sort and pagination query for React, TanStack Table or any backend. Open source, MIT. | TypeScript |
+| [**Pragma**](https://github.com/Avinash-Baraiya/Pragma) | Turns plain English like "active customers, newest first" into a validated search, filter, sort and pagination query for React, TanStack Table or any backend. Open source, MIT. | TypeScript |
 | [**Live Voting App**](https://github.com/Avinash-Baraiya/Live-Voting-App) | Real-time voting backend for high-concurrency events. Load-tested locally at 13,000+ votes per second. | Java, Redis, PostgreSQL |
 | [**PaperAI**](https://github.com/Avinash-Baraiya/PaperAI) | Document tool for working with PDFs, in active development. | In progress |
 
